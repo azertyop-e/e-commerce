@@ -1,0 +1,75 @@
+# Fichiers système
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Fichiers d'environnement
+.env
+.env.local
+.env.*.local
+
+# Dossiers de dépendances
+/vendor/
+/node_modules/
+/tools/php-cs-fixer/vendor/
+
+# Cache et logs
+/var/
+/cache/
+/logs/
+*.log
+
+# Fichiers de configuration sensibles
+/config/secrets/
+
+# Base de données
+*.sqlite
+*.db
+*.idx
+*.ndx
+
+# Fichiers de build
+/public/build/
+/public/bundles/
+/public/css/
+/public/js/
+/public/fonts/
+/public/images/
+
+# Fichiers temporaires
+*.tmp
+*.temp
+*.swp
+*.swo
+*~
+
+# IDE
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# Tests
+/coverage/
+/.phpunit.result.cache
+phpunit.xml
+
+# Composer
+composer.phar
+
+# NPM/Yarn
+package-lock.json
+yarn.lock
+.npm
+.yarn-integrity
+
+# Webpack
+/public/build/
+webpack-stats.json
+
+# Symfony
+/.symfony/
